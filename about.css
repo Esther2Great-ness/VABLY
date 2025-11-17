@@ -1,0 +1,323 @@
+/* About Section */
+.hero2 {
+  background-image: url("images/smiling-woman-writing-notes-tablet-digital-device.jpg");
+  background-size: cover;
+  background-position: right;
+  padding-top: 30rem;
+  color: white;
+  height: 300px;
+  object-fit: contain;
+}
+.content2 h2{
+  font-size: 5rem;
+  margin-top: -15rem;
+  margin-left: 700px;
+  float: inline-end;
+  clear: both;
+}
+.buttons2{
+ float: inline-end;
+ margin-right: 450px;
+}
+.buttons2 a{
+  background-color: #00C853;
+  color: white;
+  padding: 15px 30px;
+  font-size: 15px;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-decoration: none;
+}
+.buttons2 a:hover{
+  background-color: white;
+  color: #00C853;
+  border: 2px solid #00C853;
+  box-shadow: 4px 4px 10px grey;
+}
+/* === MAIN LAYOUT === */
+main {
+  margin-top: 100px; /* creates space for fixed header */
+  padding: 40px 10%;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.8;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* === SECTION: ABOUT VABLY === */
+.Aboutvably {
+  background: linear-gradient(180deg, #ffffff 0%, green 100%);
+  padding: 60px 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 60px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.Aboutvably:hover {
+  transform: translateY(-5px);
+}
+
+.Aboutvably h2 {
+  color: #2e8b57; /* dark green */
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.Aboutvably p {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* === SECTION: MISSION === */
+.mission {
+  background: linear-gradient(180deg, #ffffff 0%, green 100%);
+  padding: 60px 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.missions h2 {
+  color: #388e3c;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.missions p {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* === SECTION: WHAT WE DO === */
+.offer {
+  background: linear-gradient(180deg, #ffffff 0%, green 100%);
+  padding: 60px 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.whatwedo h2 {
+  color: #2e7d32;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.whatwedo p {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+  color: #555;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+  .hero2 {
+    padding-top: 20rem;
+    height: 200px;
+  }
+  .content2 h2 {
+    font-size: 3rem;
+    margin-top: -10rem;
+    margin-left: 200px;
+  }
+  .buttons2 {
+    margin-right: 100px;
+  }
+  main {
+    padding: 20px 5%;
+  }
+  .Aboutvably, .mission, .offer {
+    padding: 40px 20px;
+  }
+}
+/* === FOUNDER SECTION === */
+.founder {
+  background: linear-gradient(180deg, #ffffff 0%, green 100%);
+  padding: 80px 10%;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 60px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap; /* makes it stack nicely on small screens */
+}
+
+.founder h2 {
+  width: 100%;
+  text-align: center;
+  color: #2e7d32;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* === IMAGE CONTAINER === */
+.fimg {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.fimg img {
+  width: 300px; /* increased size */
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid #4CAF50;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fimg img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* === TEXT STYLING === */
+.founder p {
+  flex: 2;
+  font-size: 1.15rem;
+  color: #333;
+  font-style: italic;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0;
+}
+
+.founder p::before {
+  content: "“";
+  color: #4CAF50;
+  font-size: 2rem;
+  vertical-align: top;
+}
+
+.founder p::after {
+  content: "”";
+  color: #4CAF50;
+  font-size: 2rem;
+  vertical-align: bottom;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+  .founder {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .fimg img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .founder p {
+    max-width: 100%;
+    padding-top: 20px;
+  }
+}
+
+/* Impact Section */
+.impact-section {
+  padding: 60px 10%;
+  background: linear-gradient(180deg, #ffffff 0%, green 100%); 
+  color: #163722;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+.impact-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.impact-title {
+  font-size: 2rem;
+  margin: 0 0 8px;
+  color: #2e7d32;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.impact-sub {
+  color: #536b58;
+  margin-bottom: 32px;
+  font-size: 1rem;
+}
+
+/* grid */
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* cards */
+.impact-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px 20px;
+  box-shadow: 0 8px 30px rgba(18, 50, 17, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 40px rgba(18, 50, 17, 0.12);
+}
+
+/* icon */
+.impact-icon {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+/* number */
+.impact-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0b5c2e;
+  margin-bottom: 8px;
+}
+
+/* label */
+.impact-label {
+  font-size: 14px;
+  color: #57715a;
+  text-align: center;
+}
+
+/* special: display text for Continuous Mentor */
+.impact-number[data-target="1"] {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+/* responsive */
+@media (max-width: 980px) {
+  .impact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .impact-section { padding: 40px 6%; }
+  .impact-grid { grid-template-columns: 1fr; gap: 18px; }
+  .impact-number { font-size: 24px; }
+  .impact-icon { font-size: 28px; }
+}
+
