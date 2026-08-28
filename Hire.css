@@ -1,0 +1,736 @@
+/* =========================================
+   HIRE HERO
+========================================= */
+
+.hire-hero {
+    min-height: 650px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 100px 10%;
+
+    background:
+        linear-gradient(
+            rgba(0, 77, 38, .88),
+            rgba(0, 77, 38, .88)
+        ),
+        url("images/virtual-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.hire-hero-content {
+    max-width: 720px;
+}
+
+.hire-hero-content > span {
+    color: #a9eeb5;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.hire-hero h1 {
+    font-size: clamp(45px, 6vw, 75px);
+
+    line-height: 1.05;
+
+    margin: 20px 0;
+}
+
+.hire-hero h1 strong {
+    color: #72d789;
+}
+
+.hire-hero p {
+    max-width: 620px;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    color: #e5f5e8;
+
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+.hire-btn,
+.outline-btn {
+    padding: 14px 28px;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    font-weight: 600;
+
+    transition: .3s ease;
+}
+
+.hire-btn {
+    background: #4caf50;
+
+    color: white;
+}
+
+.outline-btn {
+    border: 1px solid white;
+
+    color: white;
+}
+
+.hire-btn:hover {
+    background: white;
+
+    color: #075c2d;
+
+    transform: translateY(-3px);
+}
+
+.outline-btn:hover {
+    background: white;
+
+    color: #075c2d;
+}
+
+
+/* =========================================
+   INTRO
+========================================= */
+
+.hire-intro {
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 100px 20px;
+
+    text-align: center;
+}
+
+.section-tag {
+    color: #2e8b57;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.hire-intro h2 {
+    color: #155d2a;
+
+    font-size: 42px;
+
+    line-height: 1.2;
+
+    margin: 15px 0 20px;
+}
+
+.hire-intro p {
+    color: #666;
+
+    line-height: 1.8;
+
+    font-size: 17px;
+}
+
+
+/* =========================================
+   SERVICES
+========================================= */
+
+.hire-services {
+    padding: 90px 8%;
+
+    background: #f5f8f5;
+}
+
+.services-heading {
+    text-align: center;
+
+    max-width: 750px;
+
+    margin: 0 auto 50px;
+}
+
+.services-heading h2 {
+    color: #155d2a;
+
+    font-size: 40px;
+}
+
+.services-grid {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.06);
+
+    transition: .3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.1);
+}
+
+.service-icon {
+    color: #4caf50;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #1b5e20;
+
+    font-size: 19px;
+
+    line-height: 1.4;
+}
+
+.service-card p {
+    color: #666;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   WHY VABLY
+========================================= */
+
+.why-hire {
+    max-width: 1200px;
+
+    margin: 100px auto;
+
+    padding: 0 30px;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+.why-image img {
+    width: 100%;
+
+    height: 500px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    box-shadow:
+        15px 15px 0 #4caf50;
+}
+
+.why-content h2 {
+    color: #155d2a;
+
+    font-size: 40px;
+
+    line-height: 1.2;
+}
+
+.why-content > p {
+    color: #666;
+
+    line-height: 1.8;
+}
+
+.benefit {
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+.benefit > span {
+    width: 30px;
+
+    height: 30px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #e5f6e8;
+
+    color: #16833b;
+
+    border-radius: 50%;
+
+    font-weight: bold;
+}
+
+.benefit h3 {
+    margin: 0 0 5px;
+
+    color: #155d2a;
+}
+
+.benefit p {
+    margin: 0;
+
+    color: #666;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   PROCESS
+========================================= */
+
+.hire-process {
+    padding: 90px 8%;
+
+    background: #075c2d;
+
+    color: white;
+}
+
+.process-heading {
+    text-align: center;
+
+    max-width: 750px;
+
+    margin: auto auto 50px;
+}
+
+.process-heading .section-tag {
+    color: #a9eeb5;
+}
+
+.process-heading h2 {
+    font-size: 40px;
+}
+
+.process-grid {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+.process-step {
+    border-top:
+        1px solid rgba(255,255,255,.3);
+
+    padding-top: 25px;
+}
+
+.process-step > span {
+    color: #72d789;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+.process-step h3 {
+    font-size: 20px;
+}
+
+.process-step p {
+    color: #d7f0dc;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.hire-form-section {
+    padding: 100px 20px;
+
+    background: #f5f8f5;
+}
+
+.form-heading {
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: auto auto 45px;
+}
+
+.form-heading h2 {
+    color: #155d2a;
+
+    font-size: 40px;
+}
+
+.form-heading p {
+    color: #666;
+}
+
+#hireForm {
+    max-width: 850px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 45px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,.08);
+}
+
+.form-row {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: 600;
+
+    color: #244c30;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 14px;
+
+    border:
+        1px solid #ddd;
+
+    border-radius: 5px;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: .3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #4caf50;
+
+    box-shadow:
+        0 0 0 3px rgba(76,175,80,.1);
+}
+
+#hireForm button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: #075c2d;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+#hireForm button:hover {
+    background: #4caf50;
+}
+
+#form-message {
+    text-align: center;
+
+    margin-top: 20px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.hire-cta {
+    padding: 100px 20px;
+
+    text-align: center;
+
+    background: #eaf5ec;
+}
+
+.hire-cta h2 {
+    color: #155d2a;
+
+    font-size: 42px;
+}
+
+.hire-cta p {
+    color: #666;
+
+    margin-bottom: 30px;
+}
+
+.hire-cta a {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    background: #075c2d;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .services-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .why-hire {
+        grid-template-columns: 1fr;
+    }
+
+    .process-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .hire-hero {
+        padding: 100px 7%;
+    }
+
+    .hire-hero h1 {
+        font-size: 45px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hire-intro h2,
+    .services-heading h2,
+    .why-content h2,
+    .process-heading h2,
+    .form-heading h2,
+    .hire-cta h2 {
+        font-size: 30px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    #hireForm {
+        padding: 25px;
+    }
+
+}
+.dropdown {
+    position: relative;
+}
+
+.dropdown .arrow {
+    color: #075c2d;
+
+    margin-left: 4px;
+
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+
+    min-width: 190px;
+
+    background: white;
+
+    padding: 10px 0;
+
+    border-radius: 6px;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.15);
+
+    z-index: 1000;
+}
+
+.dropdown-content li {
+    list-style: none;
+}
+
+.dropdown-content a {
+    display: block;
+
+    color: #333;
+
+    padding: 12px 18px;
+
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background: #eef8f0;
+
+    color: #2e8b57;
+}
+
+.dropdown.open .dropdown-content {
+    display: block;
+}
+
+:root[data-theme="dark"] .hire-intro,
+:root[data-theme="dark"] .why-hire {
+    background: var(--bg);
+}
+
+:root[data-theme="dark"] .hire-services,
+:root[data-theme="dark"] .hire-form-section {
+    background: var(--surface-soft);
+}
+
+:root[data-theme="dark"] .service-card,
+:root[data-theme="dark"] #hireForm {
+    background: var(--surface);
+    border-color: var(--border);
+}
+
+:root[data-theme="dark"] .hire-intro h2,
+:root[data-theme="dark"] .services-heading h2,
+:root[data-theme="dark"] .why-content h2,
+:root[data-theme="dark"] .form-heading h2,
+:root[data-theme="dark"] .service-card h3,
+:root[data-theme="dark"] .benefit h3 {
+    color: var(--text);
+}
+
+:root[data-theme="dark"] .hire-intro p,
+:root[data-theme="dark"] .service-card p,
+:root[data-theme="dark"] .why-content > p,
+:root[data-theme="dark"] .benefit p,
+:root[data-theme="dark"] .form-heading p {
+    color: var(--text-soft);
+}
+
+:root[data-theme="dark"] .hire-cta {
+    background: var(--surface-soft);
+}
+
+:root[data-theme="dark"] .hire-cta h2 {
+    color: var(--text);
+}
+
+:root[data-theme="dark"] .form-group input,
+:root[data-theme="dark"] .form-group select,
+:root[data-theme="dark"] .form-group textarea {
+    background: var(--surface-soft);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+:root[data-theme="dark"] .form-group input::placeholder,
+:root[data-theme="dark"] .form-group textarea::placeholder {
+    color: var(--text-muted);
+}

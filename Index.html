@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>VABLY | Smart Assistance Begins Here</title>
+
+    <meta
+      name="description"
+      content="VABLY is a next-generation Virtual Assistant Agency and Training Academy connecting skilled professionals with businesses worldwide."
+    />
+
+    <link rel="icon" type="image/jpg" href="images/Vably Logo-1.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <meta property="og:title" content="VABLY | Smart Assistance Begins Here" />
+    <meta
+      property="og:description"
+      content="Join the 6-Week VA Mentorship Program or hire a trained virtual assistant through VABLY."
+    />
+    <meta property="og:image" content="images/preview.jpg" />
+    <meta property="og:type" content="website" />
+  </head>
+
+  <body>
+    <div class="preloader" id="preloader" aria-label="Loading VABLY" role="status">
+      <img src="images/Vably Logo-1.jpg" alt="" />
+    </div>
+
+    <header>
+      <!-- LOGO -->
+      <a href="Index.html" class="logo" aria-label="VABLY Home">
+        <img src="images/Vably Logo-1.jpg" alt="VABLY logo" />
+      </a>
+
+      <!-- DESKTOP NAVIGATION -->
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="Index.html">Home</a></li>
+          <li><a href="#about" aria-current="page">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a class="links" href="#hire">Hire A VA</a></li>
+          <li><a class="links" href="Enrol.html">Enroll Now</a></li>
+
+          <li>
+            <button
+              class="theme-toggle"
+              id="themeToggle"
+              type="button"
+              aria-label="Switch to dark mode"
+              title="Toggle dark mode"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <line x1="12" y1="2" x2="12" y2="4"></line>
+                <line x1="12" y1="20" x2="12" y2="22"></line>
+                <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+                <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+                <line x1="2" y1="12" x2="4" y2="12"></line>
+                <line x1="20" y1="12" x2="22" y2="12"></line>
+                <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+                <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+              </svg>
+
+              <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M21 12.8A8.5 8.5 0 0 1 11.2 3a8.5 8.5 0 1 0 9.8 9.8Z"
+                ></path>
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- MOBILE MENU BUTTON -->
+      <button
+        class="mobile-menu-btn"
+        id="mobileMenuBtn"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- MOBILE NAVIGATION -->
+      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+        <ul>
+          <li><a href="Index.html">Home</a></li>
+          <li><a href="#about" aria-current="page">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#hire">Hire A VA</a></li>
+          <li><a href="Enrol.html" class="mobile-enroll">Enroll Now</a></li>
+
+          <li class="mobile-theme">
+            <button
+              class="theme-toggle"
+              id="mobileThemeToggle"
+              type="button"
+              aria-label="Switch to dark mode"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <line x1="12" y1="2" x2="12" y2="4"></line>
+                <line x1="12" y1="20" x2="12" y2="22"></line>
+                <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+                <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+                <line x1="2" y1="12" x2="4" y2="12"></line>
+                <line x1="20" y1="12" x2="22" y2="12"></line>
+                <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+                <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+              </svg>
+
+              <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M21 12.8A8.5 8.5 0 0 1 11.2 3a8.5 8.5 0 1 0 9.8 9.8Z"
+                ></path>
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- =====================================================
+       HERO
+       ===================================================== -->
+    <section class="hero">
+      <div class="content">
+        <h2>VABLY · Smart Assistance Begins Here</h2>
+
+        <h1>
+          Build Skills That
+          <span>Matter.</span>
+          Hire Support That Performs.
+        </h1>
+
+        <p>
+          VABLY is the next-generation Virtual Assistant Agency and Training
+          Academy. We develop skilled professionals and connect businesses with
+          reliable virtual support.
+        </p>
+
+        <div class="buttons">
+          <a class="btn" href="Enrol.html"> Join the 6-Week VA Mentorship </a>
+
+          <a class="btnn" href="Hire.html">
+            Hire a Trained Virtual Assistant
+          </a>
+        </div>
+
+        <aside>
+          <img
+            src="images/untitled.png"
+            alt="VABLY virtual assistant working"
+          />
+        </aside>
+      </div>
+    </section>
+
+    <main>
+      <!-- ===================================================
+         ABOUT
+         =================================================== -->
+      <section id="about" class="about scroll-animate">
+        <div class="about-img">
+          <img src="images/Vably Logo-1.jpg" alt="VABLY brand" />
+        </div>
+
+        <div class="about-con">
+          <h2>About <strong>VABLY</strong></h2>
+
+          <p class="ab">Smart Work is the Hard Work</p>
+
+          <p class="ba">
+            <strong>VABLY</strong> was founded on a simple idea: talent and
+            technology can work hand in hand to create better results for
+            everyone. We train virtual assistants who understand more than just
+            tasks. They understand systems, structure, and strategy.
+          </p>
+
+          <p class="ba">
+            For businesses, we provide reliable, detail-oriented professionals
+            who know how to keep things moving, even when you're not looking.
+            Our model is simple: we train, we hire, and we deliver excellence.
+          </p>
+          <a href="about.html">Read More</a>
+        </div>
+      </section>
+
+      <!-- ===================================================
+         PROGRAMS
+         =================================================== -->
+      <section id="programs" class="programs scroll-animate">
+        <div class="programs-img">
+          <img src="images/image.png" alt="VABLY mentorship program" />
+        </div>
+
+        <div class="programs-con">
+          <h2>6-Week VA Mentorship Program</h2>
+
+          <p class="ab">
+            <strong>Next Cohort Begins October 24, 2025.</strong>
+            This isn't another course. It's a guided career launch. In six
+            weeks, you'll go from curious learner to confident professional,
+            equipped with the tools, mindset, and experience to work with
+            clients worldwide.
+          </p>
+
+          <a
+            href="services.html"
+            aria-label="Register for the VA Mentorship Program"
+          >
+            Register Now
+          </a>
+        </div>
+      </section>
+
+      <!-- ===================================================
+         HIRE A VA
+         =================================================== -->
+      <section id="hire" class="hire scroll-animate">
+        <div class="hire-img">
+          <img src="images/image2.png" alt="VABLY trained virtual assistant" />
+        </div>
+
+        <div class="hire-con">
+          <h2>Hire a Trained Virtual Assistant</h2>
+
+          <p class="ab">
+            Finding the right virtual assistant can be a game-changer for your
+            business. At VABLY, we specialize in connecting you with skilled
+            professionals who are trained to meet your specific needs. Whether
+            you're looking for administrative support, customer service, or help
+            with specialized projects, our virtual assistants are ready to
+            deliver exceptional service.
+          </p>
+
+          <a href="Hire.html" aria-label="Hire a VABLY virtual assistant">
+            Hire Now
+          </a>
+        </div>
+      </section>
+
+      <!-- ===================================================
+         ENROLL CTA
+         =================================================== -->
+      <section id="enroll" class="why scroll-animate">
+        <h2>Why Choose VABLY?</h2>
+
+        <div class="carousel">
+          <div class="reasons">
+            <article class="reason">
+              <img
+                src="images/people-working-call-center.jpg"
+                alt="Professionals working together"
+              />
+              <h3>We Build, Not Just Recruit</h3>
+              <p>
+                Every assistant in our network is trained in-house through our
+                mentorship program. We don't guess at skill, we grow it.
+              </p>
+            </article>
+
+            <article class="reason">
+              <img
+                src="images/happy-successful-business-leader-signing-agreement.jpg"
+                alt="Business leader signing an agreement"
+              />
+              <h3>Reliable Support</h3>
+              <p>
+                We pride ourselves on providing dependable virtual assistants
+                who can seamlessly integrate into your workflow.
+              </p>
+            </article>
+
+            <article class="reason">
+              <img
+                src="images/dark-businesswoman-shaking-hands-with-male-colleague.jpg"
+                alt="Business professionals shaking hands"
+              />
+              <h3>Customized Solutions</h3>
+              <p>
+                Every business is unique, which is why we tailor our services to
+                meet your specific requirements.
+              </p>
+            </article>
+
+            <article class="reason">
+              <img
+                src="images/people-celebrating-world-population-day.jpg"
+                alt="People celebrating together"
+              />
+              <h3>Global Community</h3>
+              <p>
+                We connect passionate individuals and businesses from around the
+                world through excellence and innovation.
+              </p>
+            </article>
+          </div>
+
+          <button class="prev" type="button" aria-label="Previous reason">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <button class="next" type="button" aria-label="Next reason">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ===================================================
+         TESTIMONIALS
+         =================================================== -->
+      <section id="testimonials" class="testimonials scroll-animate">
+        <h2>What Our Clients Say</h2>
+
+        <div class="testimonial-slider">
+          <article class="testimonial-card active">
+            <img
+              src="images/man-wearing-round-eyeglasses-casual-t-shirt.jpg"
+              alt="Sarah L."
+            />
+
+            <p>
+              "VABLY has transformed the way we operate. Their virtual
+              assistants are skilled, reliable, and truly understand our
+              business needs."
+            </p>
+
+            <h3>Sarah L., Entrepreneur</h3>
+          </article>
+
+          <article class="testimonial-card">
+            <img
+              src="images/confident-african-businesswoman-mockup-psd-smiling-closeup-portr.jpg"
+              alt="James K."
+            />
+
+            <p>
+              "The mentorship program provided by VABLY was a game-changer for
+              my career. I gained the skills and confidence needed to succeed as
+              a virtual assistant."
+            </p>
+
+            <h3>James K., Virtual Assistant</h3>
+          </article>
+
+          <article class="testimonial-card">
+            <img
+              src="images/african-woman-successful-entrepreneur-wearing-glasses-face-portrait.jpg"
+              alt="Emily R."
+            />
+
+            <p>
+              "Hiring a virtual assistant through VABLY has been one of the best
+              decisions for my business. The support I receive is exceptional."
+            </p>
+
+            <h3>Emily R., Small Business Owner</h3>
+          </article>
+        </div>
+
+        <div class="dots" aria-label="Testimonial navigation">
+          <button
+            class="dot active"
+            type="button"
+            aria-label="Show testimonial 1"
+          ></button>
+          <button
+            class="dot"
+            type="button"
+            aria-label="Show testimonial 2"
+          ></button>
+          <button
+            class="dot"
+            type="button"
+            aria-label="Show testimonial 3"
+          ></button>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+    <footer id="contact">
+      <div class="footer-container">
+        <div class="footer-about">
+          <img
+            src="images/Vably Logo-1.jpg"
+            alt="VABLY Logo"
+            class="footer-logo"
+          />
+
+          <p>
+            VABLY is a next-generation Virtual Assistant Agency and Training
+            Academy. We prepare professionals for the global digital workspace
+            and help businesses find reliable, tech-savvy assistants to scale
+            faster.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#hire">Hire a VA</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+
+          <p>
+            Email:
+            <a href="mailto:hello@vably.com">hello@vably.com</a>
+          </p>
+
+          <p>
+            Phone:
+            <a href="tel:+2349012345678">+234 901 234 5678</a>
+          </p>
+
+          <div class="social-icons">
+            <a href="#" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.472-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+                ></path>
+                <path
+                  d="M12.001 2C6.478 2 2 6.477 2 12c0 1.892.526 3.66 1.438 5.166L2 22l4.965-1.404A9.945 9.945 0 0 0 12.001 22C17.523 22 22 17.523 22 12S17.523 2 12.001 2zm0 18.2c-1.741 0-3.362-.49-4.741-1.34l-.34-.202-3.146.89.898-3.07-.222-.317A8.18 8.18 0 0 1 3.8 12c0-4.53 3.67-8.2 8.201-8.2 4.529 0 8.2 3.67 8.2 8.2 0 4.53-3.671 8.2-8.2 8.2z"
+                ></path>
+              </svg>
+            </a>
+
+            <a href="#" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.446-2.136 2.94v5.666H9.351V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.114 20.452H3.56V9h3.554v11.452z"
+                ></path>
+              </svg>
+            </a>
+
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+                <path
+                  d="M22 12.06C22 6.505 17.523 2 12 2S2 6.505 2 12.06c0 5.02 3.657 9.184 8.438 9.94v-7.03H7.898v-2.91h2.54V9.845c0-2.507 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.459h-1.26c-1.243 0-1.63.771-1.63 1.562v1.879h2.773l-.443 2.91h-2.33V22c4.78-.756 8.437-4.92 8.437-9.94z"
+                ></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 VABLY. All Rights Reserved.
+          <span>|</span>
+          Smart Assistance Begins Here.
+        </p>
+      </div>
+    </footer>
+
+    <script src="vably.js"></script>
+  </body>
+</html>

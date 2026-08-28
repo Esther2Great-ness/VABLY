@@ -1,0 +1,694 @@
+ /* =========================================
+   ENROLL HERO
+========================================= */
+
+.enroll-hero {
+    min-height: 650px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 100px 10%;
+
+    background:
+        linear-gradient(
+            rgba(0,77,38,.9),
+            rgba(0,77,38,.9)
+        ),
+        url("images/remote-work.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: white;
+}
+
+.enroll-hero-content {
+    max-width: 750px;
+}
+
+.enroll-hero-content > span {
+    color: #a9eeb5;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.enroll-hero h1 {
+    font-size: clamp(45px,6vw,75px);
+
+    line-height: 1.05;
+
+    margin: 20px 0;
+}
+
+.enroll-hero h1 strong {
+    color: #72d789;
+}
+
+.enroll-hero p {
+    max-width: 620px;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    color: #e5f5e8;
+
+    margin-bottom: 35px;
+}
+
+.enroll-buttons {
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+.enroll-buttons a {
+    padding: 14px 28px;
+
+    background: #4caf50;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    font-weight: 600;
+
+    transition: .3s ease;
+}
+
+.enroll-buttons a:hover {
+    background: white;
+
+    color: #075c2d;
+
+    transform: translateY(-3px);
+}
+
+.enroll-buttons .secondary-btn {
+    background: transparent;
+
+    border: 1px solid white;
+}
+
+
+/* =========================================
+   PROGRAM INTRO
+========================================= */
+
+.program-intro {
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 100px 20px;
+
+    text-align: center;
+}
+
+.section-tag {
+    color: #2e8b57;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.program-intro h2 {
+    color: #155d2a;
+
+    font-size: 44px;
+
+    margin: 15px 0 20px;
+}
+
+.program-intro p {
+    color: #666;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   LEARN SECTION
+========================================= */
+
+.learn-section {
+    padding: 90px 8%;
+
+    background: #f5f8f5;
+}
+
+.learn-heading {
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: auto auto 50px;
+}
+
+.learn-heading h2 {
+    color: #155d2a;
+
+    font-size: 40px;
+}
+
+.learn-grid {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap: 25px;
+}
+
+.learn-card {
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.06);
+
+    transition: .3s ease;
+}
+
+.learn-card:hover {
+    transform: translateY(-7px);
+}
+
+.learn-card > span {
+    color: #4caf50;
+
+    font-weight: 700;
+}
+
+.learn-card h3 {
+    color: #155d2a;
+
+    font-size: 20px;
+}
+
+.learn-card p {
+    color: #666;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   SIX WEEKS
+========================================= */
+
+.weeks-section {
+    padding: 100px 8%;
+}
+
+.weeks-heading {
+    text-align: center;
+
+    max-width: 750px;
+
+    margin: auto auto 60px;
+}
+
+.weeks-heading h2 {
+    color: #155d2a;
+
+    font-size: 40px;
+}
+
+.weeks-container {
+    max-width: 900px;
+
+    margin: auto;
+}
+
+.week {
+    display: grid;
+
+    grid-template-columns: 70px 1fr;
+
+    gap: 25px;
+
+    padding: 30px 0;
+
+    border-bottom:
+        1px solid #ddd;
+}
+
+.week > span {
+    width: 50px;
+
+    height: 50px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #075c2d;
+
+    color: white;
+
+    font-weight: 700;
+}
+
+.week h3 {
+    color: #155d2a;
+
+    margin: 0 0 8px;
+}
+
+.week p {
+    color: #666;
+
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   OPPORTUNITY
+========================================= */
+
+.opportunity {
+    padding: 100px 20px;
+
+    background: #075c2d;
+
+    color: white;
+
+    text-align: center;
+}
+
+.opportunity-content {
+    max-width: 800px;
+
+    margin: auto;
+}
+
+.opportunity .section-tag {
+    color: #a9eeb5;
+}
+
+.opportunity h2 {
+    font-size: 42px;
+
+    line-height: 1.2;
+}
+
+.opportunity p {
+    color: #d7f0dc;
+
+    line-height: 1.8;
+
+    font-size: 17px;
+
+    margin-bottom: 30px;
+}
+
+.opportunity a {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    background: white;
+
+    color: #075c2d;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   WHO SECTION
+========================================= */
+
+.who-section {
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 100px 30px;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+.who-section h2 {
+    color: #155d2a;
+
+    font-size: 40px;
+
+    line-height: 1.2;
+}
+
+.who-list div {
+    padding: 18px 0;
+
+    border-bottom:
+        1px solid #ddd;
+
+    color: #444;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   APPLICATION
+========================================= */
+
+.application-section {
+    padding: 100px 20px;
+
+    background: #f5f8f5;
+}
+
+.application-heading {
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: auto auto 45px;
+}
+
+.application-heading h2 {
+    color: #155d2a;
+
+    font-size: 42px;
+}
+
+.application-heading p {
+    color: #666;
+
+    line-height: 1.7;
+}
+
+#enrollmentForm {
+    max-width: 850px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 45px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,.08);
+}
+
+.form-row {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: 600;
+
+    color: #244c30;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 14px;
+
+    border:
+        1px solid #ddd;
+
+    border-radius: 5px;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #4caf50;
+
+    box-shadow:
+        0 0 0 3px rgba(76,175,80,.1);
+}
+
+.checkbox {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.checkbox input {
+    width: auto;
+}
+
+.checkbox label {
+    margin: 0;
+
+    font-weight: normal;
+}
+
+#enrollmentForm button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: #075c2d;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+#enrollmentForm button:hover {
+    background: #4caf50;
+}
+
+#application-message {
+    text-align: center;
+
+    margin-top: 20px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.enroll-cta {
+    padding: 100px 20px;
+
+    text-align: center;
+
+    background: #eaf5ec;
+}
+
+.enroll-cta h2 {
+    max-width: 750px;
+
+    margin: 15px auto 30px;
+
+    color: #155d2a;
+
+    font-size: 42px;
+
+    line-height: 1.2;
+}
+
+.enroll-cta a {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    background: #075c2d;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .learn-grid {
+        grid-template-columns:
+            repeat(2,1fr);
+    }
+
+    .who-section {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .enroll-hero {
+        padding: 100px 7%;
+    }
+
+    .enroll-hero h1 {
+        font-size: 45px;
+    }
+
+    .program-intro h2,
+    .learn-heading h2,
+    .weeks-heading h2,
+    .opportunity h2,
+    .who-section h2,
+    .application-heading h2,
+    .enroll-cta h2 {
+        font-size: 30px;
+    }
+
+    .learn-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .week {
+        grid-template-columns: 50px 1fr;
+
+        gap: 15px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    #enrollmentForm {
+        padding: 25px;
+    }
+
+}
+
+:root[data-theme="dark"] .program-intro,
+:root[data-theme="dark"] .weeks-section,
+:root[data-theme="dark"] .who-section {
+    background: var(--bg);
+}
+
+:root[data-theme="dark"] .learn-section,
+:root[data-theme="dark"] .application-section {
+    background: var(--surface-soft);
+}
+
+:root[data-theme="dark"] .learn-card,
+:root[data-theme="dark"] #enrollmentForm {
+    background: var(--surface);
+    border-color: var(--border);
+}
+
+:root[data-theme="dark"] .program-intro h2,
+:root[data-theme="dark"] .learn-heading h2,
+:root[data-theme="dark"] .weeks-heading h2,
+:root[data-theme="dark"] .who-section h2,
+:root[data-theme="dark"] .application-heading h2,
+:root[data-theme="dark"] .learn-card h3,
+:root[data-theme="dark"] .week h3 {
+    color: var(--text);
+}
+
+:root[data-theme="dark"] .program-intro p,
+:root[data-theme="dark"] .learn-card p,
+:root[data-theme="dark"] .week p,
+:root[data-theme="dark"] .who-list div,
+:root[data-theme="dark"] .application-heading p {
+    color: var(--text-soft);
+}
+
+:root[data-theme="dark"] .enroll-cta {
+    background: var(--surface-soft);
+}
+
+:root[data-theme="dark"] .enroll-cta h2 {
+    color: var(--text);
+}
+
+:root[data-theme="dark"] .form-group input,
+:root[data-theme="dark"] .form-group textarea {
+    background: var(--surface-soft);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+:root[data-theme="dark"] .form-group input::placeholder,
+:root[data-theme="dark"] .form-group textarea::placeholder {
+    color: var(--text-muted);
+}
