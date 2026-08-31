@@ -40,6 +40,24 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+    window.addEventListener('load', () => {
+
+    const preloader = document.getElementById('preloader');
+
+    if (!preloader) return;
+
+    setTimeout(() => {
+
+      preloader.classList.add('is-hidden');
+
+      setTimeout(() => {
+        preloader.remove();
+      }, 800);
+
+    }, 1200);
+
+  });
+
   /* =====================================================
      SCROLL REVEAL
   ===================================================== */
