@@ -319,49 +319,6 @@ header .links:hover {
   color: var(--text-soft);
   font-size: 1.05rem;
   line-height: 1.8;
-.preloader {
-  position: fixed;
-  inset: 0;
-  z-index: 2000;
-  display: grid;
-  place-items: center;
-  background: #075c2d;
-  opacity: 1;
-  visibility: visible;
-  transition:
-    opacity 0.45s ease,
-    visibility 0.45s ease;
-}
-
-.preloader.is-hidden {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-
-.preloader img {
-  width: 64px;
-  height: 64px;
-  object-fit: cover;
-  border: 3px solid rgba(255, 255, 255, 0.9);
-  border-radius: 50%;
-  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.14), 0 10px 24px rgba(0, 0, 0, 0.22);
-  animation: preloaderPulse 1.15s ease-in-out infinite;
-}
-
-@keyframes preloaderPulse {
-  0%,
-  100% {
-    transform: scale(0.94);
-    opacity: 0.72;
-  }
-
-  50% {
-    transform: scale(1);
-    opacity: 1;
-  }
-}
-}
 
 /* Hero image */
 aside {
