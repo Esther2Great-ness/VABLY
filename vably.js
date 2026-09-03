@@ -1,19 +1,4 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const preloader = document.getElementById("preloader");
-
-  if (preloader) {
-    const hidePreloader = () => {
-      preloader.classList.add("is-hidden");
-      window.setTimeout(() => preloader.remove(), 500);
-    };
-
-    if (document.readyState === "complete") {
-      hidePreloader();
-    } else {
-      window.addEventListener("load", hidePreloader, { once: true });
-    }
-  }
-
   const menuButton = document.querySelector(".mobile-menu-btn, .menu-toggle");
   const mobileNav = document.querySelector(".mobile-nav");
   const responsiveNav = document.querySelector(".responsive-nav");
